@@ -1,0 +1,252 @@
+:root {
+  --ink: #1b2a26;
+  --ink-2: #45564f;
+  --ink-3: #6c7a73;
+  --primary: #1f5f4f;
+  --primary-dark: #123c31;
+  --gold: #bfa063;
+  --gold-light: #e6d7b3;
+  --paper: #f7f3ea;
+  --paper-2: #efe8da;
+  --white: #fffdf8;
+  --line: rgba(27, 42, 38, 0.12);
+  --shadow: 0 18px 40px rgba(27, 42, 38, 0.1);
+  --serif: "Source Han Serif SC", "Noto Serif SC", "Songti SC", "STSong", "SimSun", serif;
+  --sans: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+
+  /* Element Plus 主题色 */
+  --el-color-primary: #1f5f4f;
+  --el-color-primary-light-3: #528b7c;
+  --el-color-primary-light-5: #83ada2;
+  --el-color-primary-light-7: #b4cec7;
+  --el-color-primary-light-8: #cdded9;
+  --el-color-primary-light-9: #e6efec;
+  --el-color-primary-dark-2: #184b3f;
+  --el-border-radius-base: 3px;
+  --el-font-family: var(--sans);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--sans);
+  font-size: 15px;
+  line-height: 1.75;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--serif);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+p {
+  margin: 0 0 1em;
+}
+
+.container {
+  width: 1200px;
+  max-width: 92%;
+  margin: 0 auto;
+}
+
+.section {
+  padding: 92px 0;
+}
+
+.section--paper {
+  background: var(--paper-2);
+}
+
+.section--ink {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.serif {
+  font-family: var(--serif);
+}
+
+.muted {
+  color: var(--ink-3);
+}
+
+.gold {
+  color: var(--gold);
+}
+
+/* 通用按钮（描边风格） */
+.btn-line {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 26px;
+  border: 1px solid var(--gold);
+  color: var(--gold);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  background: transparent;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.btn-line:hover {
+  background: var(--gold);
+  color: #fff;
+}
+
+.btn-line--dark {
+  border-color: var(--primary);
+  color: var(--primary);
+}
+
+.btn-line--dark:hover {
+  background: var(--primary);
+  color: #fff;
+}
+
+/* 卡片 */
+.soft-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.soft-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow);
+}
+
+/* 标题装饰线 */
+.title-rule {
+  width: 44px;
+  height: 2px;
+  background: var(--gold);
+  margin: 18px 0;
+}
+
+.title-rule--center {
+  margin: 18px auto;
+}
+
+/* 首页/列表的图片容器 */
+.cover {
+  overflow: hidden;
+  background: var(--paper-2);
+}
+
+.cover img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s ease;
+}
+
+.cover:hover img {
+  transform: scale(1.06);
+}
+
+/* 滚动出现动画 */
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* 富文本正文 */
+.rich-text {
+  color: var(--ink-2);
+  font-size: 16px;
+  line-height: 2;
+}
+
+.rich-text p {
+  margin-bottom: 1.2em;
+}
+
+.rich-text h3 {
+  margin: 1.6em 0 0.8em;
+  color: var(--ink);
+}
+
+.rich-text img {
+  margin: 1.4em 0;
+  border-radius: 2px;
+}
+
+/* 页面进入动画 */
+.fade-enter-active,
+.fade-leave-active {
+  transition: opacity 0.25s ease;
+}
+
+.fade-enter-from,
+.fade-leave-to {
+  opacity: 0;
+}
+
+/* Element Plus 微调 */
+.el-button {
+  font-family: var(--sans);
+  letter-spacing: 0.04em;
+}
+
+.el-card {
+  --el-card-border-color: var(--line);
+}
+
+.el-dialog {
+  --el-dialog-border-radius: 4px;
+}
+
+.el-pagination {
+  justify-content: center;
+  margin-top: 40px;
+}
+
+@media (max-width: 1024px) {
+  .section {
+    padding: 64px 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 48px 0;
+  }
+  body {
+    font-size: 14px;
+  }
+}

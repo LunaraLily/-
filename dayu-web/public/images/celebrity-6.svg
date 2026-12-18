@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640">
+  <defs>
+    <linearGradient id="ajifp5r" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58301f"/><stop offset="100%" stop-color="#b06a44"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="640" fill="url(#ajifp5r)"/>
+  <circle cx="520" cy="140" r="120" fill="#f7e6c6" opacity="0.1"/>
+  <path d="M0 470 L 200 300 L 340 452 L 500 332 L 640 468 L 640 640 L 0 640 Z" fill="#331b12" opacity="0.45"/>
+  <rect x="40" y="40" width="560" height="560" fill="none" stroke="#f7e6c6" stroke-opacity="0.3"/>
+  <text x="320" y="372" text-anchor="middle" fill="#f7e6c6" font-size="220" font-family="'Source Han Serif SC','Songti SC','STSong',serif">陈</text>
+</svg>

@@ -1,0 +1,1 @@
+import{z as r}from"./index-f80wZ5-V.js";const t=r({user:JSON.parse(localStorage.getItem("dayu_user")||"null")});function a(e){t.user=e,localStorage.setItem("dayu_user",JSON.stringify(e))}function o(){t.user=null,localStorage.removeItem("dayu_user")}export{o as l,a as s,t as u};
